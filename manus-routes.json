@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "path": "/", "title": "Marwa Mohamed — Front-End Developer" },
+    { "path": "/about.html", "title": "About — Marwa Mohamed" },
+    { "path": "/projects.html", "title": "Projects — Marwa Mohamed" },
+    { "path": "/project-details.html", "title": "Project Details — Marwa Mohamed" },
+    { "path": "/contact.html", "title": "Contact — Marwa Mohamed" }
+  ]
+}
